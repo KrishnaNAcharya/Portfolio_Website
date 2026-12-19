@@ -16,16 +16,16 @@ const Achievements = memo(function Achievements() {
     {
       id: 1,
       title: "Technical Advisor - IDEA Association",
-      description: "Serving as Technical Advisor for the Intelligence and Data Science Engineers' Association (IDEA) at NMAM Institute of Technology, guiding technical development initiatives and mentoring students in AI and Data Science projects.",
-      date: "2024 - Present",
+      description: "Served as Technical Advisor for the Intelligence and Data Science Engineers' Association (IDEA) at NMAM Institute of Technology, guiding technical development initiatives and mentoring students in AI and Data Science projects.",
+      date: "2024 - 2026",
       organization: "NMAM Institute of Technology",
       category: "other"
     },
     {
       id: 2,
       title: "Class Representative - AI & DS Batch 2026",
-      description: "Serving as the official Class Representative for the 2026 batch of B.Tech in Artificial Intelligence and Data Science, facilitating communication between students and faculty while representing class interests in academic and administrative matters.",
-      date: "2024 - Present",
+      description: "Served as the official Class Representative for the 2026 batch of B.Tech in Artificial Intelligence and Data Science, facilitating communication between students and faculty while representing class interests in academic and administrative matters.",
+      date: "2024 - 2026",
       organization: "NMAM Institute of Technology",
       category: "academic"
     },

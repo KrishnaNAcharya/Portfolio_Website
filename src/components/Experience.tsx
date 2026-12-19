@@ -14,47 +14,62 @@ const Experience = memo(function Experience() {
   // Memoize static data to prevent unnecessary re-computation
   const experiencesData = useMemo((): ExperienceItem[] => [
     {
-      id: 1,
-      title: "AI Backend Intern",
+      id: 3,
+      title: "Associate Software Engineer",
       company: "Thomson Reuters",
       location: "",
-      period: "",
-      description: [],
+      period: "January 2027 - Present",
+      description: [
+        "Working as an Associate Software Engineer at Thomson Reuters, building on experience delivering AI-assisted data-mapping systems."
+      ],
+      technologies: []
+    },
+    {
+      id: 1,
+      title: "Integrations Intern",
+      company: "Thomson Reuters",
+      location: "",
+      period: "05 January 2026 - 05 January 2027",
+      description: [
+        "Co-built OneSource OneConnect’s AI mapping platform end to end using a Python LLM agent service, Java 25/Spring Boot REST API, and Next.js portal. Re-architected agents for horizontal scaling with PostgreSQL-backed state, versioned migrations, SKIP LOCKED job leasing, health probes, and graceful shutdown.",
+        "Built the CoCounsel AI Agent for OneSource Reconciliation to automate end-to-end workflows, root-cause analysis, and report generation. Designed production guardrails with an MCP server that excludes write/approve operations, server-side rule enforcement, immutable versioned rules, idempotent commits, and human approval.",
+        "Profiled validation and traced 21–56-second latency to reloading a ~3.5 MB XSD schema per call, versus ~1 second to check 300 rules. Benchmarked single-call LLMs against multi-step agents; the single call was 3× faster with higher recall, informing architecture decisions.",
+        "Designed tenant-scoped RBAC and provisioning by reverse-engineering a 15+ service C#/.NET and Java identity platform spanning OAuth2 M2M, RSA-signed JWT webhooks, and Azure Service Bus. Caught four design defects before build, including a service-account leak, incorrect status mapping, and missed account switching."
+      ],
       technologies: [
-        "Java",
-        "Spring Boot",
         "Python",
-        "LangGraph",
-        "LangChain",
+        "Java 25",
+        "Spring Boot",
+        "Next.js",
+        "PostgreSQL",
         "MCP",
-        "Agents"
+        "C#/.NET",
+        "OAuth2 M2M",
+        "RSA-signed JWTs",
+        "Azure Service Bus"
       ]
     },
     {
       id: 2,
-      title: "Full Stack Developer",
+      title: "Software Developer Intern",
       company: "Inspirante Technologies Private Limited",
       location: "Remote, India",
       period: "31 May 2025 - 30 November 2025",
       certificateUrl: "https://drive.google.com/file/d/1-aUewJoKWJy-pUSDaUnKP6D7gRgEMSQ0/view?usp=sharing",
       description: [
-        "Developed an enterprise-grade College ERP system handling academic workflows such as attendance, enrollment, assessments, and multi-role dashboards using Next.js 15, TypeScript, PostgreSQL, and Prisma ORM, while mentoring junior developers.",
+        "Developed an enterprise-grade College ERP system for academic workflows including attendance, enrollment, assessments, and multi-role dashboards using Next.js 15, TypeScript, PostgreSQL, and Prisma ORM, while mentoring junior developers.",
         "Implemented scalable RESTful APIs with modular routing, JWT-based RBAC, and CSV import/export pipelines, ensuring robust validation across student, teacher, and admin workflows.",
         "Designed a normalized relational schema with 40+ entities and 20+ tables supporting electives, multi-attempt assessments, and semester-wise offerings with department-based restrictions.",
-        "Optimized performance and cost with Prisma connection pooling, filtered queries, and selective data inclusion, enabling seamless usage for over 10,000+ users.",
-        "Developed responsive, accessible dashboards using Next.js App Router, React Server Components, implementing server-side rendering for 15+ pages with optimized data fetching patterns."
+        "Optimized performance and cost with Prisma connection pooling, filtered queries, and selective data inclusion, enabling seamless usage for 10,000+ users.",
+        "Developed responsive, accessible dashboards with the Next.js App Router and React Server Components, implementing server-side rendering for 15+ pages with optimized data-fetching patterns."
       ],
       technologies: [
         "Next.js 15",
         "TypeScript",
-        "Node.js",
         "PostgreSQL",
-        "Tailwind CSS",
-        "Express.js",
         "Prisma ORM",
-        "JWT",
-        "CSV",
-        "RESTful APIs"
+        "REST APIs",
+        "JWT-based RBAC"
       ]
     }
   ], [])

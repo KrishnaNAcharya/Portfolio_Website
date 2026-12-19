@@ -2,7 +2,6 @@ import { useEffect, useRef, useMemo, useCallback, memo } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { HoverEffect } from './ui/card-hover-effect'
-import { SkillCategory } from '@/lib/types'
 import { ReactNode } from 'react'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -19,14 +18,14 @@ const About = memo(function About() {
       description: (
         <ul className='list-disc ml-5 space-y-1 columns-2'>
           <li>Java</li>
-          <li>C</li>
-          <li>C++</li>
-          <li>Python</li>
           <li>JavaScript</li>
           <li>TypeScript</li>
+          <li>SQL</li>
+          <li>Python</li>
+          <li>C</li>
+          <li>C++</li>
           <li>HTML</li>
           <li>CSS</li>
-          <li>SQL</li>
           <li>R</li>
         </ul>
       ) as ReactNode,
@@ -36,37 +35,48 @@ const About = memo(function About() {
       title: "Frameworks & Libraries",
       description: (
         <ul className='list-disc ml-5 space-y-1 columns-2'>
-          <li>React.js</li>
+          <li>Spring Boot</li>
+          <li>Angular</li>
+          <li>Claude Agent SDK</li>
+          <li>Google ADK</li>
           <li>Next.js</li>
+          <li>React.js</li>
           <li>Node.js</li>
           <li>Express.js</li>
           <li>Tailwind CSS</li>
           <li>GSAP</li>
+          <li>PyTorch</li>
           <li>TensorFlow</li>
-          <li>Spring Boot</li>
         </ul>
       ) as ReactNode,
     },
     {
-      id: "tools-platforms",
-      title: "Tools & Platforms",
+      id: "cloud-tools",
+      title: "Cloud & Tools",
       description: (
         <ul className='list-disc ml-5 space-y-1 columns-2'>
-          <li>GitHub</li>
-          <li>VS Code</li>
+          <li>AWS (ECS, RDS, S3)</li>
+          <li>GCP (Cloud Run, AlloyDB)</li>
+          <li>Docker</li>
+          <li>Azure DevOps</li>
+          <li>Datadog</li>
+          <li>Braintrust</li>
+          <li>Gradle</li>
+          <li>Git</li>
           <li>Postman</li>
-          <li>Cloudinary</li>
-          <li>Prisma ORM</li>
-          <li>Figma</li>
-          <li>Firebase</li>
-          <li>MongoDB</li>
-          <li>MySQL</li>
           <li>PostgreSQL</li>
+          <li>Prisma ORM</li>
           <li>NeonDB</li>
-          <li>Kaggle</li>
+          <li>Hugging Face</li>
+          <li>Model Context Protocol</li>
+          <li>Firebase</li>
+          <li>Cloudinary</li>
+          <li>Figma</li>
+          <li>Vercel</li>
+          <li>Render</li>
         </ul>
       ) as ReactNode,
-    }
+    },
   ], [])
 
   // Memoize GSAP animation configurations
@@ -150,36 +160,23 @@ const About = memo(function About() {
             id="skills-heading"
             className='text-5xl sm:text-8xl font-bold inline border-b-4 border-emerald-500 text-white'
           >
-            Skills & Hobbies
+            Skills
           </h2>
         </header>
         
         <section aria-label="Technical skills and expertise">
-          <HoverEffect items={skillCategories} className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 py-4" />
+          <HoverEffect items={skillCategories} className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 md:gap-8 py-4" />
         </section>
 
         {/* Text Sections */}
         <article ref={setSectionRef(0)} className='text-justify px-2 md:px-0'>
           <h3 className='text-3xl font-semibold mt-8 md:mt-10 mb-4 md:mb-5 text-center sm:text-left'>Current Focus</h3>
           <p className='text-lg md:text-2xl text-white text-justify leading-relaxed'>
-            I am currently focused on strengthening my problem-solving skills through an in-depth study of Data Structures and Algorithms (DSA). I also plan to explore System Design and SpringBoot when I get the time. Beyond technical growth, I prioritize maintaining both physical and mental well-being and am preparing rigorously for upcoming placement opportunities.
+            I am currently learning System Design, keeping my Data Structures and Algorithms skills sharp, and exploring the fundamentals and applications of Large Language Models.
           </p>
         </article>
 
-        <article ref={setSectionRef(1)} className='text-justify px-2 md:px-0'>
-          <h3 className='text-3xl font-semibold mt-10 mb-5 text-center sm:text-left'>Additional Interests</h3>
-          <p className='text-lg md:text-2xl text-white text-justify leading-relaxed'>
-            I have a foundational understanding of Machine Learning (ML) and Large Language Models (LLMs), which drives my curiosity toward cutting-edge developments in AI. I&apos;m especially interested in the evolving landscape of artificial intelligence, its societal implications, real-world applications, and the hardware innovations that enable progress.
-          </p>
-        </article>
 
-        <div ref={setSectionRef(2)} className='text-justify px-2 md:px-0'>
-          <h3 className='text-3xl font-semibold mt-10 mb-5 text-center sm:text-left'>Outside the Code</h3>
-          <p className='text-lg md:text-2xl text-white text-justify leading-relaxed'>
-            In my downtime, I enjoy listening to music, playing video games, and exploring technologies, both new and vintage. I&apos;m also passionate about photography and often find myself deep in niche research topics just for the thrill of understanding something new.<br/>
-            Fun fact: I rarely watch movies, series, or anime. Instead, I read the plot summaries. It&apos;s faster, more efficient, and oddly satisfying (yes, I&apos;m that person).
-          </p>
-        </div>
       </div>
     </section>
   )

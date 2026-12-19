@@ -32,19 +32,18 @@ const Projects = memo(function Projects() {
     },
     {
       id: 2,
-      title: "SonicSeeker: AI powered media analysis platform",
-      description: "Full-stack AI media platform with 99.4% accurate speech-to-text transcription and multi-language support",
+      title: "SonicSeeker: AI-Powered Media Analysis Platform",
+      description: "AI media platform for transcription, translation, diarization, summarization, emotion detection, and mind map generation.",
       image: "/assets/SonicSeeker.png",
-      technologies: ["Next.js 15", "Express.js", "MongoDB Atlas", "Hugging Face", "OpenAI Faster-Whisper", "PyAnnote.audio", "D3.js", "Meta LLaMA 3", "WaveSurfer.js", "CUDA"],
+      technologies: ["Next.js 15", "Express.js", "OpenAI Whisper", "Hugging Face", "NLLB-200", "PyAnnote", "LLaMA 3", "BART", "CUDA"],
       features: [
         "Developed a full-stack AI media platform achieving 99.4% accurate real-time speech-to-text transcription with timestamps, using Next.js 15, Express.js, MongoDB Atlas, Hugging Face models, and OpenAI Faster-Whisper.",
         "Architected a flexible NoSQL schema enabling efficient storage, indexing, and retrieval of multilingual transcripts, speaker metadata, and sentiment tags with semantic search capabilities.",
-        "Integrated Facebook NLLB-200's distilled 600M, PyAnnote.audio, D3.js and Meta LLaMA 3 for multi-language translation, speaker diarization, and generative mind map summarization of dialogue flow and key speaker topics across media formats.",
+        "Integrated Facebook NLLB-200 distilled 600M, PyAnnote.audio, D3.js, and Meta LLaMA 3 for multilingual translation, speaker diarization, and generative mind-map summaries of dialogue flow and key speaker topics across media formats.",
         "Built NLP pipelines for speech summarization, emotion detection, entity extraction, and interactive synchronized playback with semantic search across 10+ languages using sentiment.js, compromise.js, Facebook BART, WaveSurfer.js, and FFmpeg.",
-        "Engineered a scalable backend with RESTful APIs, Memoization, Batch processing, Model caching, JWT authentication, and file processing pipelines supporting 5+ formats, with CUDA acceleration improving processing speed by 93.34%."
+        "Engineered a scalable backend with RESTful APIs, memoization, batch processing, model caching, JWT authentication, and file-processing pipelines supporting 5+ formats; CUDA acceleration improved processing speed by 93.34%."
       ],
       githubUrl: "https://github.com/KrishnaNAcharya/SonicSeeker",
-      liveUrl: "example.com",
       category: "ai"
     },
     {
@@ -112,7 +111,6 @@ const Projects = memo(function Projects() {
         "Designed a fully responsive, mobile-first UI with adaptive navigation, dynamic UI components, and seamless user experience, supporting multiple concurrent users with session isolation and automatic file cleanup."
       ],
       githubUrl: "https://github.com/KrishnaNAcharya/Xtract",
-      liveUrl: "example.com",
       category: "web"
     },
     {
@@ -134,16 +132,16 @@ const Projects = memo(function Projects() {
     },
     {
       id: 8,
-      title: "IDEA Association Branch Website",
-      description: "Official interactive website for Intelligence and Data Science Engineers' Association with 3D carousel and fuzzy search capabilities",
+      title: "IDEA Website",
+      description: "Website for the AI & DS department at NMAM Institute of Technology, featuring a dynamic gallery and 3D carousel.",
       image: "/assets/IDEA.png",
-      technologies: ["Next.js 15", "TypeScript", "Tailwind CSS", "Framer Motion", "Radix UI", "shadcn/ui", "PostgreSQL", "Prisma ORM", "Cloudinary"],
+      technologies: ["Next.js 15", "TypeScript", "Tailwind CSS", "Framer Motion", "Radix UI", "shadcn/ui", "NeonDB", "PostgreSQL", "Prisma ORM", "Cloudinary", "Fuse.js", "Firebase", "Google Drive API"],
       features: [
-        "Built an advanced image gallery featuring a 3D carousel using Next.js 15, integrated with Cloudinary and styled with TypeScript and Tailwind CSS.",
-        "Engineered a fully responsive and accessible UI with Framer Motion, Radix UI, and shadcn components, ensuring smooth animations and cross-device usability.",
-        "Architected modular API routes and implemented NeonDB with Prisma ORM, leveraging Fuse.js for optimized fuzzy search, advanced category filtering, and high-performance data retrieval.",
-        "Developed a secure, role-based admin dashboard integrating custom authentication hooks and Firebase, streamlining the management of dynamic content like events, team profiles, and achievements.",
-        "Designed a dynamic form-generation engine with unified media uploading capabilities, orchestrating seamless data pipelines across client interfaces, Firebase Storage, and Google Drive APIs."
+        "Built the official website for the Intelligence and Data Science Engineers’ Association (IDEA) at NMAM Institute of Technology, including a dynamic image gallery with 25+ state variables and an interactive 3D carousel.",
+        "Created a responsive, accessible interface with Next.js 15, TypeScript, Tailwind CSS, Framer Motion, Radix UI, and shadcn/ui for smooth cross-device interactions.",
+        "Architected modular API routes and stored application data in NeonDB (PostgreSQL) through Prisma ORM; integrated Cloudinary for media and Fuse.js for fuzzy search and category filtering.",
+        "Developed a role-based admin dashboard with custom authentication hooks and Firebase to manage events, team profiles, and achievements.",
+        "Built a dynamic form-generation and media-upload workflow connecting the site with Firebase Storage and Google Drive APIs; advised a 10-member Agile team and guided sprint collaboration."
       ],
       githubUrl: "",
       liveUrl: "https://idea-nmamit.in",
@@ -154,7 +152,7 @@ const Projects = memo(function Projects() {
   // Memoize button click handlers
   const createButtonHandler = useCallback((url: string) => (e: React.MouseEvent) => {
     e.stopPropagation()
-    if (url && url !== "example.com" && url !== "#") {
+    if (url && url !== "#") {
       window.open(url, '_blank', 'noopener,noreferrer')
     }
   }, [])
@@ -204,7 +202,7 @@ const Projects = memo(function Projects() {
                   View Code
                 </button>
               )}
-              {project.liveUrl && project.liveUrl !== "example.com" && (
+              {project.liveUrl && project.liveUrl !== "#" && (
                 <button
                   type="button"
                   onClick={createButtonHandler(project.liveUrl)}
