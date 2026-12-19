@@ -26,7 +26,7 @@ const About = memo(function About() {
           <li>C++</li>
           <li>HTML</li>
           <li>CSS</li>
-          <>R</>
+          <li>R</li>
         </ul>
       ) as ReactNode,
     },
