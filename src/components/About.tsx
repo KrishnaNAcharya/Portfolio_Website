@@ -40,7 +40,7 @@ const About = memo(function About() {
           <li>Claude Agent SDK</li>
           <li>Google ADK</li>
           <li>Next.js</li>
-          <>React.js</>
+          <li>React.js</li>
           <li>Node.js</li>
           <li>Express.js</li>
           <li>Tailwind CSS</li>
