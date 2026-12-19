@@ -99,7 +99,7 @@ const Home = memo(function Home({ setLoading }: HomeProps) {
           </h1>
           <div ref={descriptionRef} className="text-white text-lg md:text-2xl py-4 md:py-5 max-w-3xl text-justify leading-relaxed">
             <p className="mb-3 text-justify">
-              Hi, I&apos;m Krishna N Acharya, a final-year B.Tech student in Artificial Intelligence and Data Science at NMAM Institute of Technology.<br/>
+              Hi, I&apos;m Krishna N Acharya, a B.Tech graduate in Artificial Intelligence and Data Science from NMAM Institute of Technology.<br/>
               I&apos;m passionate about full-stack development, with a strong focus on building high-performance, efficient, and user-centric applications. I enjoy exploring both modern and legacy technologies, often experimenting with tools just to understand their potential. It&apos;s a habit fueled by curiosity and a touch of perfectionism.
             </p>
             <p className="mb-3 text-justify">

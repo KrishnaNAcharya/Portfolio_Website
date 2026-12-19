@@ -19,7 +19,7 @@ const Education = memo(function Education() {
       location: "Nitte, India",
       degree: "B.Tech in Artificial Intelligence and Data Science",
       score: "CGPA: 9.01",
-      duration: "August 2022 - May 2026 (Expected)",
+      duration: "August 2022 - June 2026",
     },
     {
       id: 2,
