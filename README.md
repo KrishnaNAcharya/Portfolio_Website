@@ -4,7 +4,7 @@ A modern, responsive portfolio website showcasing my journey as a Full-Stack Dev
 
 ## 🚀 Live Website
 
-**[www.krishnanacharya.me](https://www.krishnanacharya.me)**
+**[www.krishnanacharya.tech](https://www.krishnanacharya.tech)**
 
 ## 👨‍💻 About Me
 
